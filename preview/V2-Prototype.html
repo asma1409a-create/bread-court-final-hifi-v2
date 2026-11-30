@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="ar" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=730">
+<title>النموذج التفاعلي الكامل + لوحة المراجعة — Bread Court V2</title>
+<style>html,body{margin:0;background:#FAF3E8}#root{width:730px;height:844px;position:relative;overflow:hidden}</style>
+</head>
+<body>
+<div id="root"></div>
+<script src="runtime/dc-local.js"></script>
+<script src="runtime/HiFi-V2.def.js"></script>
+<script>
+DC_DEF("V2-Prototype", {"template":"<helmet>\n<link rel=\"stylesheet\" href=\"https://fonts.googleapis.com/css2?family=El+Messiri:wght@500;600;700&amp;family=IBM+Plex+Sans+Arabic:wght@400;500;700&amp;display=swap\">\n<style>body{margin:0}<\/style>\n<\/helmet>\n<dc-import name=\"HiFi-V2\" start=\"welcome\" panel=\"{{ yes }}\" hint-size=\"730px,844px\"><\/dc-import>\n","props":{"$preview":{"width":730,"height":844}},"logic":"class Component extends DCLogic {\n  renderVals() { return { yes: true }; }\n}\n"});
+DC_MOUNT("V2-Prototype", document.getElementById("root"));
+</script>
+</body>
+</html>

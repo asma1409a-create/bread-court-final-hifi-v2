@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bread Court — Final High-Fidelity V2</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;700&display=swap">
+<style>
+:root{--cream:#FAF3E8;--brown:#5C3A21;--gold:#D9822B}
+*{box-sizing:border-box}
+body{margin:0;background:var(--cream);color:var(--brown);font-family:'IBM Plex Sans Arabic',Tahoma,sans-serif}
+header{display:flex;align-items:center;gap:20px;padding:28px 40px;border-bottom:1px solid rgba(92,58,33,.15)}
+header img{width:96px;height:96px}
+header h1{margin:0;font-size:28px}
+header p{margin:4px 0 0;color:rgba(92,58,33,.8)}
+main{padding:24px 40px 64px}
+h2{margin:40px 0 16px;font-size:22px;display:flex;align-items:center;gap:10px}
+h2::before{content:"";width:6px;height:22px;border-radius:3px;background:var(--gold)}
+.proto{display:flex;gap:24px;align-items:flex-start;flex-wrap:wrap}
+.proto iframe{width:730px;height:844px;border:0;border-radius:20px;box-shadow:0 10px 30px rgba(92,58,33,.15);background:#fff}
+.row{display:flex;gap:24px;overflow-x:auto;padding-bottom:12px}
+.card{margin:0;flex:none;width:234px;display:flex;flex-direction:column;gap:8px}
+.frame{width:234px;height:506px;overflow:hidden;border-radius:16px;box-shadow:0 6px 18px rgba(92,58,33,.14);background:#fff}
+.frame iframe{width:390px;height:844px;border:0;transform:scale(.6);transform-origin:top right;pointer-events:none}
+figcaption{display:flex;justify-content:space-between;align-items:center;gap:8px;font-weight:700;font-size:14px}
+.chip{font-size:12px;font-weight:500;padding:2px 10px;border-radius:999px;border:1px solid rgba(92,58,33,.25)}
+.chip.new{background:var(--gold);border-color:var(--gold)}
+.card a,.note a{color:var(--brown);font-size:13px}
+.note{max-width:720px;line-height:1.8;font-size:14px;color:rgba(92,58,33,.85)}
+</style>
+</head>
+<body>
+<header>
+  <img src="assets/brand/logo-final-approved.png" alt="محكمة الخبز — Bread Court">
+  <div><h1>Bread Court — Final High-Fidelity V2</h1><p>جميع الشاشات النهائية بترتيب رحلة المستخدم، مع النموذج التفاعلي الكامل.</p></div>
+</header>
+<main>
+  <h2>النموذج التفاعلي الكامل</h2>
+  <div class="proto">
+    <iframe src="preview/V2-Prototype.html" title="النموذج التفاعلي الكامل"></iframe>
+    <div class="note">
+      <p>النموذج يبدأ من شاشة الترحيب. لوحة المراجعة بجانبه تتيح تجربة الحالات الخاصة، والملفات التجريبية الجاهزة، والانتقال المباشر بين الشاشات.</p>
+      <p><a href="preview/V2-Prototype.html" target="_blank" rel="noopener">فتح النموذج في نافذة مستقلة</a></p>
+    </div>
+  </div>
+  <h2>التأسيس: الترحيب والملف الغذائي والرئيسية</h2>
+  <div class="row">
+      <figure class="card">
+        <div class="frame"><iframe src="preview/V2-H01-Welcome.html" title="H01 · الترحيب" loading="lazy" tabindex="-1"></iframe></div>
+        <figcaption><span>H01 · الترحيب</span><span class="chip new">محدّثة</span></figcaption>
+        <a href="preview/V2-H01-Welcome.html" target="_blank" rel="noopener">فتح بالحجم الكامل</a>
+      </figure>
+      <figure class="card">
+        <div class="frame"><iframe src="preview/V2-H02-Needs.html" title="H02 · الملف الغذائي" loading="lazy" tabindex="-1"></iframe></div>
+        <figcaption><span>H02 · الملف الغذائي</span><span class="chip">معتمدة</span></figcaption>
+        <a href="preview/V2-H02-Needs.html" target="_blank" rel="noopener">فتح بالحجم الكامل</a>
+      </figure>
+      <figure class="card">
+        <div class="frame"><iframe src="preview/V2-H03-Goals.html" title="H03 · الأهداف الغذائية" loading="lazy" tabindex="-1"></iframe></div>
+        <figcaption><span>H03 · الأهداف الغذائية</span><span class="chip">معتمدة</span></figcaption>
+        <a href="preview/V2-H03-Goals.html" target="_blank" rel="noopener">فتح بالحجم الكامل</a>
+      </figure>
+      <figure class="card">
+        <div class="frame"><iframe src="preview/V2-H04-Home.html" title="H04 · الرئيسية" loading="lazy" tabindex="-1"></iframe></div>
+        <figcaption><span>H04 · الرئيسية</span><span class="chip">معتمدة</span></figcaption>
+        <a href="preview/V2-H04-Home.html" target="_blank" rel="noopener">فتح بالحجم الكامل</a>
+      </figure>
+      <figure class="card">
+        <div class="frame"><iframe src="preview/V2-H05-Cases.html" title="H05 · قضاياي" loading="lazy" tabindex="-1"></iframe></div>
+        <figcaption><span>H05 · قضاياي</span><span class="chip">معتمدة</span></figcaption>
+        <a href="preview/V2-H05-Cases.html" target="_blank" rel="noopener">فتح بالحجم الكامل</a>
+      </figure>
+  </div>
+  <h2>مسار التحقيق</h2>
+  <div class="row">
+      <figure class="card">
+        <div class="frame"><iframe src="preview/V2-H06-Scan.html" title="H06 · تصوير الملصق" loading="lazy" tabindex="-1"></iframe></div>
+        <figcaption><span>H06 · تصوير الملصق</span><span class="chip">معتمدة</span></figcaption>
+        <a href="preview/V2-H06-Scan.html" target="_blank" rel="noopener">فتح بالحجم الكامل</a>
+      </figure>
+      <figure class="card">
+        <div class="frame"><iframe src="preview/V2-H07-CaseFile.html" title="H07 · ملف القضية" loading="lazy" tabindex="-1"></iframe></div>
+        <figcaption><span>H07 · ملف القضية</span><span class="chip">معتمدة</span></figcaption>
+        <a href="preview/V2-H07-CaseFile.html" target="_blank" rel="noopener">فتح بالحجم الكامل</a>
+      </figure>
+      <figure class="card">
+        <div class="frame"><iframe src="preview/V2-H08-Investigation.html" title="H08 · مشهد التحقيق" loading="lazy" tabindex="-1"></iframe></div>
+        <figcaption><span>H08 · مشهد التحقيق</span><span class="chip">معتمدة</span></figcaption>
+        <a href="preview/V2-H08-Investigation.html" target="_blank" rel="noopener">فتح بالحجم الكامل</a>
+      </figure>
+      <figure class="card">
+        <div class="frame"><iframe src="preview/V2-H09-Summary.html" title="H09 · خلاصة التحقيق" loading="lazy" tabindex="-1"></iframe></div>
+        <figcaption><span>H09 · خلاصة التحقيق</span><span class="chip">معتمدة</span></figcaption>
+        <a href="preview/V2-H09-Summary.html" target="_blank" rel="noopener">فتح بالحجم الكامل</a>
+      </figure>
+      <figure class="card">
+        <div class="frame"><iframe src="preview/V2-H10-Retake.html" title="H10 · صورة غير واضحة" loading="lazy" tabindex="-1"></iframe></div>
+        <figcaption><span>H10 · صورة غير واضحة</span><span class="chip">معتمدة</span></figcaption>
+        <a href="preview/V2-H10-Retake.html" target="_blank" rel="noopener">فتح بالحجم الكامل</a>
+      </figure>
+      <figure class="card">
+        <div class="frame"><iframe src="preview/V2-H11-Insufficient.html" title="H11 · المعلومات غير كافية" loading="lazy" tabindex="-1"></iframe></div>
+        <figcaption><span>H11 · المعلومات غير كافية</span><span class="chip">معتمدة</span></figcaption>
+        <a href="preview/V2-H11-Insufficient.html" target="_blank" rel="noopener">فتح بالحجم الكامل</a>
+      </figure>
+  </div>
+  <h2>مسار المحاكمة</h2>
+  <div class="row">
+      <figure class="card">
+        <div class="frame"><iframe src="preview/V2-H12-Trial.html" title="H12 · المتنافسان" loading="lazy" tabindex="-1"></iframe></div>
+        <figcaption><span>H12 · المتنافسان</span><span class="chip">معتمدة</span></figcaption>
+        <a href="preview/V2-H12-Trial.html" target="_blank" rel="noopener">فتح بالحجم الكامل</a>
+      </figure>
+      <figure class="card">
+        <div class="frame"><iframe src="preview/V2-H13-TrialScan.html" title="H13 · كاميرا المحاكمة" loading="lazy" tabindex="-1"></iframe></div>
+        <figcaption><span>H13 · كاميرا المحاكمة</span><span class="chip">معتمدة</span></figcaption>
+        <a href="preview/V2-H13-TrialScan.html" target="_blank" rel="noopener">فتح بالحجم الكامل</a>
+      </figure>
+      <figure class="card">
+        <div class="frame"><iframe src="preview/V2-H14-Extract.html" title="H14 · التحقق من الأدلة" loading="lazy" tabindex="-1"></iframe></div>
+        <figcaption><span>H14 · التحقق من الأدلة</span><span class="chip">معتمدة</span></figcaption>
+        <a href="preview/V2-H14-Extract.html" target="_blank" rel="noopener">فتح بالحجم الكامل</a>
+      </figure>
+      <figure class="card">
+        <div class="frame"><iframe src="preview/V2-H15-Court.html" title="H15 · قاعة المحكمة والستارة" loading="lazy" tabindex="-1"></iframe></div>
+        <figcaption><span>H15 · قاعة المحكمة والستارة</span><span class="chip">معتمدة</span></figcaption>
+        <a href="preview/V2-H15-Court.html" target="_blank" rel="noopener">فتح بالحجم الكامل</a>
+      </figure>
+      <figure class="card">
+        <div class="frame"><iframe src="preview/V2-H16-Verdict.html" title="H16 · الحكم: فائز مناسب" loading="lazy" tabindex="-1"></iframe></div>
+        <figcaption><span>H16 · الحكم: فائز مناسب</span><span class="chip">معتمدة</span></figcaption>
+        <a href="preview/V2-H16-Verdict.html" target="_blank" rel="noopener">فتح بالحجم الكامل</a>
+      </figure>
+      <figure class="card">
+        <div class="frame"><iframe src="preview/V2-H17-VerdictNone.html" title="H17 · الحكم: لا يوجد منتج مناسب" loading="lazy" tabindex="-1"></iframe></div>
+        <figcaption><span>H17 · الحكم: لا يوجد منتج مناسب</span><span class="chip">معتمدة</span></figcaption>
+        <a href="preview/V2-H17-VerdictNone.html" target="_blank" rel="noopener">فتح بالحجم الكامل</a>
+      </figure>
+  </div>
+  <h2>مسار الموسوعة</h2>
+  <div class="row">
+      <figure class="card">
+        <div class="frame"><iframe src="preview/V2-H18-Library.html" title="H18 · المكتبة" loading="lazy" tabindex="-1"></iframe></div>
+        <figcaption><span>H18 · المكتبة</span><span class="chip">معتمدة</span></figcaption>
+        <a href="preview/V2-H18-Library.html" target="_blank" rel="noopener">فتح بالحجم الكامل</a>
+      </figure>
+      <figure class="card">
+        <div class="frame"><iframe src="preview/V2-H19-Category.html" title="H19 · موضوعات القسم" loading="lazy" tabindex="-1"></iframe></div>
+        <figcaption><span>H19 · موضوعات القسم</span><span class="chip">معتمدة</span></figcaption>
+        <a href="preview/V2-H19-Category.html" target="_blank" rel="noopener">فتح بالحجم الكامل</a>
+      </figure>
+      <figure class="card">
+        <div class="frame"><iframe src="preview/V2-H20-Story.html" title="H20 · قصة الموضوع" loading="lazy" tabindex="-1"></iframe></div>
+        <figcaption><span>H20 · قصة الموضوع</span><span class="chip">معتمدة</span></figcaption>
+        <a href="preview/V2-H20-Story.html" target="_blank" rel="noopener">فتح بالحجم الكامل</a>
+      </figure>
+      <figure class="card">
+        <div class="frame"><iframe src="preview/V2-H21-ReadMore.html" title="H21 · القراءة العلمية والمراجع" loading="lazy" tabindex="-1"></iframe></div>
+        <figcaption><span>H21 · القراءة العلمية والمراجع</span><span class="chip">معتمدة</span></figcaption>
+        <a href="preview/V2-H21-ReadMore.html" target="_blank" rel="noopener">فتح بالحجم الكامل</a>
+      </figure>
+  </div>
+</main>
+</body>
+</html>
